@@ -1,0 +1,71 @@
+{
+  "terraform": {
+    "reusable_module": 1,
+    "remote_state": 1,
+    "plan_required": 1,
+    "env_separation": 1,
+    "drift_detection": 1,
+    "version_pinning": 1,
+    "recovery_path": "documented"
+  },
+  "aws_kubernetes": {
+    "network_owner": "platform",
+    "autoscaling": 1,
+    "workload_identity": 1,
+    "least_privilege": 1,
+    "requests_limits": 1,
+    "network_policy": 1,
+    "rds_backup": 1,
+    "static_delivery": "cloudfront-s3"
+  },
+  "cicd": {
+    "pipeline": 1,
+    "tests": 1,
+    "security_gate": 1,
+    "progressive_delivery": 1,
+    "production_validation": 1,
+    "rollback": 1,
+    "multi_env_promotion": 1
+  },
+  "observability": {
+    "prometheus": 1,
+    "grafana": 1,
+    "logs": 1,
+    "slo": 1,
+    "burn_rate_alerts": 1,
+    "customer_impact_signal": 1,
+    "owner": "sre",
+    "runbook": "docs/customer-runbook.md"
+  },
+  "security": {
+    "secrets": 1,
+    "encryption": 1,
+    "audit_evidence": 1,
+    "vulnerability_scan": 1,
+    "access_review": 1,
+    "soc2_mapping": 1,
+    "iso27001_mapping": 1,
+    "hipaa_mapping": 1,
+    "break_glass": 1
+  },
+  "customer": {
+    "implementation_owner": "sre",
+    "environment_discovery": 1,
+    "onboarding_checklist": 1,
+    "training_delivered": 1,
+    "runbook_handoff": 1,
+    "adoption_success_criteria": 1,
+    "gap_tracking": 1,
+    "escalation_path": 1
+  },
+  "data": {
+    "pipeline_owner": "data-platform",
+    "retry_policy": 1,
+    "dead_letter": 1,
+    "backpressure": 1,
+    "idempotency": 1,
+    "partition_strategy": "tenant+time",
+    "capacity_headroom": 1,
+    "lineage_retention_owner": "data-platform"
+  }
+}
