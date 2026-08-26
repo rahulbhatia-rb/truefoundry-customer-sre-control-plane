@@ -1,0 +1,9 @@
+{
+  "terraform": {},
+  "aws_kubernetes": {},
+  "cicd": {},
+  "observability": {},
+  "security": {},
+  "customer": {},
+  "data": {}
+}
